@@ -1,6 +1,10 @@
 /* Place inside of admin/styles/{*}/main.css (default) */
 
 .button-main {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    
     border: 1px solid #999;
     padding: 4px 7px;
     background: #e3e3e3 url(images/submit_bg.png) repeat-x top;
